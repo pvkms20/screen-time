@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- Background: warm paper tone matching the app's palette -->
+  <rect width="512" height="512" rx="112" fill="#1F2420"/>
+  <!-- Open book / logbook glyph in the amber accent -->
+  <g stroke="#C9963E" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M256 168c-24-28-64-40-112-40-8 0-16 8-16 16v208c0 8 8 16 16 16 48 0 88 12 112 40 24-28 64-40 112-40 8 0 16-8 16-16V144c0-8-8-16-16-16-48 0-88 12-112 40z"/>
+    <path d="M256 168v240"/>
+  </g>
+  <!-- A small streak/flame mark, echoing the streak feature -->
+  <circle cx="378" cy="118" r="30" fill="#B8593F"/>
+</svg>
